@@ -1,0 +1,123 @@
+{
+  "package": "me.lyft.android",
+  "name": "Lyft",
+  "company": "Lyft, Inc.",
+  "owners": [
+    "Lyft, Inc."
+  ],
+  "domains": [
+    "lyft.com"
+  ],
+  "researched": "2026-12-26",
+  "facts": [
+    {
+      "question": 1,
+      "kind": "fine",
+      "effect": "serious",
+      "says": "source",
+      "date": "2026-10-29",
+      "text": "California's Attorney General announced a settlement in which Lyft pays $1.8 million in civil penalties. The state claimed that Lyft did not let people opt out of the sale of their personal information inside the app. Lyft must now offer that option in the app.",
+      "quote": "The settlement includes $1.8 million in civil penalties",
+      "url": "https://oag.ca.gov/node/632063",
+      "unsure": "The announcement does not say whether Lyft admitted or denied the claims."
+    },
+    {
+      "question": 3,
+      "kind": "ads",
+      "effect": "bad",
+      "says": "company",
+      "date": "2026-12-15",
+      "text": "Lyft says it shares personal information with other companies for marketing and advertising. It says some of this may count as a \"sale\" or \"sharing\" of personal information under certain state privacy laws.",
+      "quote": "We share your personal information with third parties for marketing and advertising purposes",
+      "url": "https://www.lyft.com/privacy"
+    },
+    {
+      "question": 2,
+      "kind": "sensitive_data",
+      "effect": "bad",
+      "says": "company",
+      "date": "2026-12-15",
+      "text": "Lyft collects the precise location of riders when they open and use the app. This continues in the background from the moment a ride is requested until it ends.",
+      "quote": "including while the app is running in the background from the time you request a ride until it ends",
+      "url": "https://www.lyft.com/privacy"
+    },
+    {
+      "question": 2,
+      "kind": "sensitive_data",
+      "effect": "bad",
+      "says": "company",
+      "date": "2026-12-15",
+      "text": "When riders and drivers contact each other through Lyft, the company collects details of that contact, including what is written in text and chat messages.",
+      "quote": "the contents of SMS and chat messages",
+      "url": "https://www.lyft.com/privacy"
+    },
+    {
+      "question": 2,
+      "kind": "sensitive_data",
+      "effect": "bad",
+      "says": "company",
+      "date": "2026-12-15",
+      "text": "Lyft says it may listen to or record phone calls made through its platform, for security purposes. It says it will tell users before such a call begins.",
+      "quote": "we may also monitor or record the contents of phone calls",
+      "url": "https://www.lyft.com/privacy"
+    },
+    {
+      "question": 2,
+      "kind": "sensitive_data",
+      "effect": "neutral",
+      "says": "company",
+      "date": "2026-12-15",
+      "text": "If you give permission, Lyft can read the names and contact details in your phone's address book, for example so that you can refer friends.",
+      "quote": "You may set your device permissions to grant Lyft access to your contact lists",
+      "url": "https://www.lyft.com/privacy"
+    },
+    {
+      "question": 2,
+      "kind": "sensitive_data",
+      "effect": "neutral",
+      "says": "company",
+      "date": "2026-12-15",
+      "text": "Lyft receives audio and video that users choose to send, including recordings made during a ride.",
+      "quote": "Users may choose to send us audio and video content, including in-ride recordings",
+      "url": "https://www.lyft.com/privacy"
+    },
+    {
+      "question": 3,
+      "kind": "ai_training",
+      "effect": "neutral",
+      "says": "company",
+      "date": "2026-05-04",
+      "text": "Lyft says companies that build self-driving vehicles can use data from its real-world rides to train their models. It says the signals from rides are combined and anonymized.",
+      "quote": "Partners can leverage our real-world ridehail miles to train and update their models",
+      "url": "https://www.lyft.com/blog/posts/lyft-mobility-expertise-powers-av-partners",
+      "unsure": "We could not confirm independently that the data is anonymized. The privacy policy does not mention AI training by name."
+    },
+    {
+      "question": 3,
+      "kind": "denial",
+      "effect": "neutral",
+      "says": "company",
+      "date": "2026",
+      "text": "Lyft says it does not sell personal information for money. It adds that sharing data without payment may still count as \"selling\" under some US state privacy laws.",
+      "quote": "We do not sell your personal information to third parties for money",
+      "url": "https://www.lyft.com/privacy/sharing",
+      "unsure": "The page shows no exact date, only the year 2026 in its footer.",
+      "unchecked": true
+    },
+    {
+      "question": 3,
+      "kind": "opt_out",
+      "effect": "good",
+      "says": "company",
+      "date": "2026",
+      "text": "To opt out of data sharing for ads, open Settings in the Lyft app, go to Privacy and turn off \"Share my Information\" under Your Privacy Choices. You can also do it on lyft.com/privacy/sharing after logging in.",
+      "quote": "toggle under Your Privacy Choices",
+      "url": "https://www.lyft.com/privacy/sharing",
+      "unsure": "The page shows no exact date, only the year 2026 in its footer. Lyft says you may still see ads based on your activity with Lyft.",
+      "unchecked": true
+    }
+  ],
+  "missing": [
+    5
+  ]
+}

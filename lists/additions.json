@@ -1,0 +1,96 @@
+{
+  "trackers": [
+    {
+      "domain": "appsflyer.com",
+      "company": "AppsFlyer",
+      "url": "https://www.appsflyer.com/",
+      "quote": "Connect attribution, revenue, and engagement data in one view."
+    },
+    {
+      "domain": "appsflyersdk.com",
+      "company": "AppsFlyer",
+      "url": "https://www.appsflyer.com/",
+      "quote": "Connect attribution, revenue, and engagement data in one view."
+    },
+    {
+      "domain": "branch.io",
+      "company": "Branch Metrics",
+      "url": "https://github.com/duckduckgo/tracker-radar/blob/main/domains/US/branch.io.json",
+      "quote": "Third-Party Analytics Marketing"
+    },
+    {
+      "domain": "braze.com",
+      "company": "Braze",
+      "url": "https://www.braze.com/docs/user_guide/administrative/access_braze/sdk_endpoints"
+    },
+    {
+      "domain": "braze.eu",
+      "company": "Braze",
+      "url": "https://www.braze.com/docs/user_guide/administrative/access_braze/sdk_endpoints"
+    },
+    {
+      "domain": "browser-intake-ap1-datadoghq.com",
+      "company": "Datadog",
+      "url": "https://docs.datadoghq.com/real_user_monitoring/setup.md"
+    },
+    {
+      "domain": "browser-intake-ap2-datadoghq.com",
+      "company": "Datadog",
+      "url": "https://docs.datadoghq.com/real_user_monitoring/setup.md"
+    },
+    {
+      "domain": "browser-intake-datadoghq.com",
+      "company": "Datadog",
+      "url": "https://docs.datadoghq.com/real_user_monitoring/setup.md"
+    },
+    {
+      "domain": "browser-intake-datadoghq.eu",
+      "company": "Datadog",
+      "url": "https://docs.datadoghq.com/real_user_monitoring/setup.md"
+    },
+    {
+      "domain": "browser-intake-uk1-datadoghq.com",
+      "company": "Datadog",
+      "url": "https://docs.datadoghq.com/real_user_monitoring/setup.md"
+    },
+    {
+      "domain": "browser-intake-us3-datadoghq.com",
+      "company": "Datadog",
+      "url": "https://docs.datadoghq.com/real_user_monitoring/setup.md"
+    },
+    {
+      "domain": "browser-intake-us5-datadoghq.com",
+      "company": "Datadog",
+      "url": "https://docs.datadoghq.com/real_user_monitoring/setup.md"
+    },
+    {
+      "domain": "graph.facebook.com",
+      "company": "Facebook",
+      "url": "https://developers.facebook.com/docs/app-events/",
+      "quote": "App Events allows your app or web page to track events, such as a person installing your app or completing a purchase."
+    },
+    {
+      "domain": "mixpanel.com",
+      "company": "Mixpanel",
+      "url": "https://github.com/duckduckgo/tracker-radar/blob/main/domains/US/mixpanel.com.json",
+      "quote": "Third-Party Analytics Marketing"
+    }
+  ],
+  "names": {
+    "Functional Software": "Sentry",
+    "Segment.io": "Segment"
+  },
+  "browsers": [
+    "com.android.chrome",
+    "com.brave.browser",
+    "com.duckduckgo.mobile.android",
+    "com.microsoft.emmx",
+    "com.opera.browser",
+    "com.sec.android.app.sbrowser",
+    "com.vivaldi.browser",
+    "org.chromium.chrome",
+    "org.mozilla.firefox",
+    "org.mozilla.focus",
+    "org.torproject.torbrowser"
+  ]
+}

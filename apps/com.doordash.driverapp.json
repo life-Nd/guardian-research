@@ -1,0 +1,77 @@
+{
+  "package": "com.doordash.driverapp",
+  "name": "Dasher",
+  "company": "DoorDash",
+  "owners": ["DoorDash", "Dash API"],
+  "domains": ["doordash.com", "dashapi.com"],
+  "researched": "2026-12-25",
+  "facts": [
+    {
+      "question": 1, "kind": "breach", "effect": "serious", "says": "source", "date": "2026-12-06",
+      "text": "Attackers searched DoorDash's systems for weaknesses between 22 October and 25 November 2026 and got to data of users. Contact details leaked; for a small group of Dashers perhaps also delivery counts, first delivery date and referral bonuses.",
+      "quote": "hackers may have accessed additional information",
+      "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack.amp",
+      "unsure": "Canada is 'reportedly' affected. How many people is not known. Read in one article only."
+    },
+    {
+      "question": 1, "kind": "denial", "effect": "neutral", "says": "company", "date": "2026-12-06",
+      "text": "DoorDash says no passwords, full bank details, payment cards, ID numbers or licence information were accessed.",
+      "quote": "no full bank account information, payment card information or passwords were accessed during this incident",
+      "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack.amp"
+    },
+    {
+      "question": 1, "kind": "breach", "effect": "bad", "says": "source", "date": "2022-08-25",
+      "text": "A breach through a supplier. For Dashers mostly name and phone number or email address.",
+      "quote": "primarily included name and phone number or email address",
+      "url": "https://techcrunch.com/?p=2378471"
+    },
+    {
+      "question": 1, "kind": "breach", "effect": "bad", "says": "source", "date": "2019-09-26",
+      "text": "A breach in 2019 affected 4.9 million customers, delivery workers and merchants. The driver's licence data of about 100,000 delivery workers was stolen.",
+      "quote": "delivery workers also had their driver’s license information stolen in the breach",
+      "url": "https://techcrunch.com/2019/09/26/doordash-data-breach/"
+    },
+    {
+      "question": 1, "kind": "fine", "effect": "serious", "says": "source", "date": "2024-02-21",
+      "text": "A $375,000 penalty in California for selling customers' personal information without telling them. It was about customers, not Dashers.",
+      "quote": "DoorDash sold its California customers’ personal information without providing notice or an opportunity to opt out of that sale",
+      "url": "https://oag.ca.gov/node/581291"
+    },
+    {
+      "question": 2, "kind": "sensitive_data", "effect": "bad", "says": "company", "date": "2026-12-05",
+      "text": "Your precise location, also while the app is in the background.",
+      "quote": "we process your precise location information, including when our apps are running in the foreground... or background",
+      "url": "https://help.doordash.com/dashers/s/privacy-policy-ca?language=en_CA"
+    },
+    {
+      "question": 2, "kind": "sensitive_data", "effect": "serious", "says": "company", "date": "2026-12-05",
+      "text": "A face scan and photos of your ID, checked by another company, Persona, and deleted within two years.",
+      "quote": "data about your facial geometry (which may be considered to be biometric data in some jurisdictions)",
+      "url": "https://help.doordash.com/dashers/s/privacy-policy-ca?language=en_CA"
+    },
+    {
+      "question": 2, "kind": "sensitive_data", "effect": "bad", "says": "company", "date": "2026-12-05",
+      "text": "Recordings of your taps and scrolls.",
+      "quote": "including through session replay technology",
+      "url": "https://help.doordash.com/dashers/s/privacy-policy-ca?language=en_CA"
+    },
+    {
+      "question": 3, "kind": "ads", "effect": "serious", "says": "company", "date": "2026-12-05",
+      "text": "Your data may go to marketing and advertising partners.",
+      "quote": "To Marketing and Advertising Partners, to enable marketing and advertising activities.",
+      "url": "https://help.doordash.com/dashers/s/privacy-policy-ca?language=en_CA"
+    },
+    {
+      "question": 3, "kind": "opt_out", "effect": "good", "says": "company", "date": "2026-12-05",
+      "text": "You can opt out of that: Account Settings, Account, Account Data, Marketing Choices.",
+      "url": "https://help.doordash.com/dashers/s/privacy-policy-ca?language=en_CA"
+    },
+    {
+      "question": 3, "kind": "ai_training", "effect": "bad", "says": "company", "date": "2026-12-05",
+      "text": "Your data is used to develop AI models. The policy mentions no way to opt out.",
+      "quote": "developing machine learning models, algorithms and artificial intelligence models based on signals, data and information obtained through the Contractor Services",
+      "url": "https://help.doordash.com/dashers/s/privacy-policy-ca?language=en_CA"
+    }
+  ],
+  "missing": [5]
+}
